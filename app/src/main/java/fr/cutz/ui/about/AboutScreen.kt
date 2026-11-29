@@ -53,6 +53,8 @@ fun AboutScreen(modifier: Modifier = Modifier) {
                 Text(stringResource(R.string.about_license), style = MaterialTheme.typography.bodyMedium)
             }
         }
+        item { Text(stringResource(R.string.about_appearance), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary) }
+        item { AppIconPicker() }
         item { Text(stringResource(R.string.about_icons), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary) }
         items(packs, key = { it.id }) { PackCard(it) }
         item {

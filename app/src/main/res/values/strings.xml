@@ -135,4 +135,7 @@
     <string name="about_hide_license">Masquer la licence</string>
     <string name="about_trademarks">Les logos de Simple Icons sont des marques de leurs propriétaires respectifs. Leur présence n\'implique aucune affiliation ni approbation.</string>
     <string name="about_libraries">Bibliothèques logicielles</string>
+    <string name="about_appearance">Apparence</string>
+    <string name="icon_color_title">Couleur de l\'icône</string>
+    <string name="icon_color_hint">Sur l\'écran d\'accueil. Le lanceur peut mettre quelques secondes à l\'actualiser.</string>
 </resources>

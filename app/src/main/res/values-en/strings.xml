@@ -124,4 +124,7 @@
     <string name="about_hide_license">Hide licence</string>
     <string name="about_trademarks">Simple Icons logos are trademarks of their respective owners. Their presence implies no affiliation or endorsement.</string>
     <string name="about_libraries">Software libraries</string>
+    <string name="about_appearance">Appearance</string>
+    <string name="icon_color_title">Icon colour</string>
+    <string name="icon_color_hint">On the home screen. The launcher may take a few seconds to refresh.</string>
 </resources>
